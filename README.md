@@ -1,4 +1,32 @@
-# GitHub Repository Bootstrap
+# DemandIntelHarbor
+
+Industrial demand sensing that turns early customer inquiries, calls, negotiations, and technical requirements into demand signals for procurement, production, and raw-material planning.
+
+DemandIntelHarbor is a provisional product identity; it is not trademark-cleared and no external identifier is reserved.
+
+## Product overview
+
+DemandIntelHarbor is a product concept for identifying and qualifying demand signals that appear before a confirmed order. It aims to preserve customer and technical context, distinguish tentative interest from commitments, and make uncertainty visible to commercial and planning teams.
+
+The product focuses on early demand sensing and signal interpretation. It does not own or replace a forecasting engine, and it does not execute procurement or production decisions.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+This repository records a product concept and discovery context. Customer validation, signal-extraction quality, forecast impact, and production readiness have not been established. Architecture, models, providers, integrations, storage, deployment, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
